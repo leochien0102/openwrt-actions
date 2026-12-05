@@ -199,6 +199,22 @@ apply_patches() {
     fi
 
     apply_patch_dir "$PATCH_DIR/$target"
+
+    # Enable TCP socket revocation and expose the running kernel config on both targets.
+    python3 - <<'PY'
+from pathlib import Path
+p = Path('package/kernel/linux/modules/netsupport.mk')
+s = p.read_text()
+start = s.index('define KernelPackage/inet-diag\n')
+end = s.index('\nendef', start)
+block = s[start:end]
+old = '\tCONFIG_INET_DIAG_DESTROY=n\n'
+new = ' \\\n'.join('\tCONFIG_' + opt + '=y' for opt in ('IKCONFIG', 'IKCONFIG_PROC', 'INET_DIAG_DESTROY')) + '\n'
+if new not in block:
+    if block.count(old) != 1:
+        raise SystemExit('Unexpected inet-diag recipe; verify kernel options before building')
+    p.write_text(s[:start] + block.replace(old, new) + s[end:])
+PY
 }
 
 #################################
@@ -407,6 +423,19 @@ download_sources() {
 build_firmware() {
     msg "Building"
     make -j"$(nproc)" V=s
+    # Never collect an image whose effective kernel config is missing or ambiguous.
+    local board subtarget configs
+    board=$(sed -n 's/^CONFIG_TARGET_BOARD="\(.*\)"$/\1/p' .config)
+    subtarget=$(sed -n 's/^CONFIG_TARGET_SUBTARGET="\(.*\)"$/\1/p' .config)
+    configs=(build_dir/target-*/linux-"${board}_${subtarget}"/linux-*/.config)
+    if [[ ${#configs[@]} != 1 || ! -f ${configs[0]} ]] ||
+       ! grep -qx 'CONFIG_PACKAGE_kmod-inet-diag=y' .config ||
+       ! grep -qx 'CONFIG_INET_DIAG_DESTROY=y' "${configs[0]}" ||
+       ! grep -qx 'CONFIG_IKCONFIG_PROC=y' "${configs[0]}" ||
+       ! grep -Eqx 'CONFIG_INET_TCP_DIAG=[ym]' "${configs[0]}"; then
+        echo "Missing or ambiguous TCP diag configuration for $board/$subtarget" >&2
+        return 1
+    fi
 }
 
 #################################
