@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="186" viewBox="0 0 588 186">
+  <title>x86_64 — PVE / QCOW2</title>
+  <rect width="588" height="186" rx="20" fill="#0c2239"/>
+  <g fill="none" stroke="#75c9ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="40" y="51" width="134" height="38" rx="7"/><path d="M56 70h6m12 0h6m32 0h43"/>
+    <rect x="40" y="99" width="134" height="38" rx="7"/><path d="M56 118h6m12 0h6m32 0h43"/>
+    <path d="M516 72h28v28m0-28-40 40"/>
+  </g>
+  <text x="214" y="88" fill="#f4faff" font-family="DejaVu Sans, sans-serif" font-size="50" font-weight="bold">x86_64</text>
+  <text x="216" y="137" fill="#75c9ff" font-family="DejaVu Sans Mono, monospace" font-size="27">PVE / QCOW2</text>
+</svg>

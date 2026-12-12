@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="186" viewBox="0 0 588 186">
+  <title>H28K — ARMv8 / IMG.GZ</title>
+  <rect width="588" height="186" rx="20" fill="#0c2239"/>
+  <g fill="none" stroke="#58ebce" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 91l30-36h83l30 36"/><rect x="36" y="91" width="143" height="43" rx="9"/>
+    <path d="M60 81l15-19m7 19 9-19m15 19V62m23 19-7-19m28 19-13-19M55 105h26v16H55zM92 105h26v16H92zM142 111h4m10 0h4"/>
+    <path d="M516 72h28v28m0-28-40 40"/>
+  </g>
+  <text x="214" y="88" fill="#f4faff" font-family="DejaVu Sans, sans-serif" font-size="50" font-weight="bold">H28K</text>
+  <text x="216" y="137" fill="#58ebce" font-family="DejaVu Sans Mono, monospace" font-size="27">ARMv8 / IMG.GZ</text>
+</svg>

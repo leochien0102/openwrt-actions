@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="216" viewBox="0 0 1200 216">
+  <title>LEDE → Feeds → Patches → Build → Release</title>
+  <rect width="1200" height="216" rx="22" fill="#081a30"/>
+  <g transform="translate(124 79)">
+    <circle r="49" fill="#10364a" stroke="#226079" stroke-width="2"/>
+    <path d="M-9-14-24 0-9 14M9-14 24 0 9 14M5-21-5 21" fill="none" stroke="#58ebce" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text y="102" text-anchor="middle" fill="#edf7ff" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">LEDE</text>
+  </g>
+  <path d="M190 79h105l-13-12m13 12-13 12" stroke="#75c9ff" fill="none" stroke-width="4" stroke-linejoin="round"/>
+  <g transform="translate(362 79)">
+    <circle r="49" fill="#10364a" stroke="#226079" stroke-width="2"/>
+    <path d="M0-23 26-10 0 3-26-10ZM-26 1 0 14 26 1M-26 12 0 25 26 12" fill="none" stroke="#58ebce" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text y="102" text-anchor="middle" fill="#edf7ff" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">Feeds</text>
+  </g>
+  <path d="M428 79h105l-13-12m13 12-13 12" stroke="#75c9ff" fill="none" stroke-width="4" stroke-linejoin="round"/>
+  <g transform="translate(600 79)">
+    <circle r="49" fill="#10364a" stroke="#226079" stroke-width="2"/>
+    <path d="M-20-23H6L20-9V23H-20ZM6-23V-9H20M-9 5H9M0-4V14" fill="none" stroke="#58ebce" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text y="102" text-anchor="middle" fill="#edf7ff" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">Patches</text>
+  </g>
+  <path d="M666 79h105l-13-12m13 12-13 12" stroke="#75c9ff" fill="none" stroke-width="4" stroke-linejoin="round"/>
+  <g transform="translate(838 79)">
+    <circle r="49" fill="#10364a" stroke="#226079" stroke-width="2"/>
+    <path d="M-19-19H19V19H-19ZM-8-8H8V8H-8ZM-9-26V-19M9-26V-19M-9 26V19M9 26V19M-26-9H-19M-26 9H-19M26-9H19M26 9H19" fill="none" stroke="#58ebce" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text y="102" text-anchor="middle" fill="#edf7ff" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">Build</text>
+  </g>
+  <path d="M904 79h105l-13-12m13 12-13 12" stroke="#75c9ff" fill="none" stroke-width="4" stroke-linejoin="round"/>
+  <g transform="translate(1076 79)">
+    <circle r="49" fill="#10364a" stroke="#226079" stroke-width="2"/>
+    <path d="M-23-22H1L25 2 2 25-23 0ZM-8-12a4 4 0 1 0 0 8 4 4 0 1 0 0-8M-3 4l6 6L13-1" fill="none" stroke="#58ebce" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text y="102" text-anchor="middle" fill="#edf7ff" font-family="DejaVu Sans, sans-serif" font-size="35" font-weight="bold">Release</text>
+  </g>
+</svg>
