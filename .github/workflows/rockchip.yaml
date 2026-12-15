@@ -93,6 +93,8 @@ jobs:
             echo 'body<<RELEASE_NOTES_EOF'
             echo 'Rockchip weekly build — ${{ steps.tag.outputs.tag }}'
             echo
+            echo '**包管理器变更**：从本版起，固件跟随 LEDE 上游，改用 APK 构建和管理软件包。旧版 IPK 包不能直接安装，请改用对应的 APK 包。'
+            echo
             echo '| Target | Firewall |'
             echo '|--------|----------|'
             echo '| Rockchip H28K | fw4 (nftables) |'

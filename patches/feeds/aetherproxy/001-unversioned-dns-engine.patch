@@ -1,0 +1,20 @@
+Use an unversioned virtual provide so APK can install both DNS engines.
+SSR Plus needs chinadns-ng alongside aether-proxy's preferred aether-dns.
+
+--- a/aether-dns/Makefile
++++ b/aether-dns/Makefile
+@@ -43,5 +43,5 @@
+   URL:=https://github.com/leochien0102/aether-dns
+   DEPENDS:=@(aarch64||x86_64)
+-  PROVIDES:=dns-engine
++  PROVIDES:=@dns-engine
+   DEFAULT_VARIANT:=1
+ endef
+--- a/chinadns-ng/Makefile
++++ b/chinadns-ng/Makefile
+@@ -45,4 +45,4 @@
+   URL:=https://github.com/zfl9/chinadns-ng
+   DEPENDS:=@(aarch64||x86_64)
+-  PROVIDES:=dns-engine
++  PROVIDES:=@dns-engine
+ endef
